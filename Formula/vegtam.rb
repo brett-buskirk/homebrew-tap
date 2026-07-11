@@ -5,8 +5,8 @@
 class Vegtam < Formula
   desc "Wanderer — a pocket CLI for whatever repo you're standing in"
   homepage "https://github.com/brett-buskirk/vegtam"
-  url "https://github.com/brett-buskirk/vegtam/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "3ba9b5ee886b7bfa8c5e1000066fd774ab96c73a8695d4d2c14d28fd433265f9"
+  url "https://github.com/brett-buskirk/vegtam/archive/refs/tags/v1.0.2.tar.gz"
+  sha256 "312596c5c688c17b29557c192018d95b55ad4d8d1e17d11f7a327977d3751aa6"
   license "MIT"
 
   def install
