@@ -1,6 +1,7 @@
 # Roadmap
 
-_What's planned for homebrew-tap — check items off as they ship._
+_What's planned for the tap._
 
 ## Next
-- [ ] Define the first milestone.
+- [ ] Add formulae for the rest of the estate's shell tools as they're ready for Homebrew
+      (huginn, geri, freki, muninn, grimnir).
