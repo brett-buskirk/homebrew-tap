@@ -1,10 +1,10 @@
 # Changelog
 
-All notable changes to homebrew-tap are documented here. The format is based on
-[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
-[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+Notable changes to the tap itself (formulae added or removed). Per-tool version bumps aren't tracked
+here — those live in each tool's own repo. The format is based on
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
 ### Added
-- Initial scaffold.
+- **`vegtam`** formula — install with `brew install brett-buskirk/tap/vegtam`.
